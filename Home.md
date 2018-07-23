@@ -2,7 +2,7 @@ Forms are JSON files controlled by Logiks Form Schema 1.0.
 
 
 ### Form Fields
-+ hooks : 
++ hooks : hooks to be called on certain events
 + source : Contain source elements which defines where to store forms data
 + forcefill : Contains the field elements which needs to be filled automatic on form submit
 + gotolink : Contains the link to redirect after form submit
@@ -20,41 +20,44 @@ Forms are JSON files controlled by Logiks Form Schema 1.0.
 + type : defines the format in which data to be stored(sql, php)
 + table : contains table in which form data should be filled
 + where : contains condition on table fields
-+ file : 
++ file : path of the php file either absolute or relative to APPROOT
 
 
 ### Form Actions
-+ label
-+ class
-+ icon
-+ type
-+ extras
++ label : text on the button
++ class : additional class for the button
++ icon : icon to be displayed on the button
++ type : type of button
++ extras : extra attributes for the button
 
 ### Field Elements
 + label : Contains the display text for the field
 + type : is the type of field, defined under : Field Type
-+ placeholder
 + group : contains name of tab in which field element should include
-+ class
-+ tips : 
-+ width : 
-+ policy : 
-+ vmode : 
++ class : additional class to be given to the field
++ placeholder : text to be displayed when user input is not there
++ tips : tooltip for the field
++ width : length of the field in ui in terms of columns
++ policy : security policy that is checked before displaying the edit/create field
++ vmode : defines if the field is displayed always or only when editing or creating, possible values (edit, new)
 + default : Default data to set when creating new
 + form : if set to false, will not appear in forms
 + infoview : if set to false, will not appear in infoview
 + search : if is dropdown, and not multiple, search allows you to search across data.
-+ hidden : 
-+ readonly
-+ disabled
++ hidden : hidden fields are not visible to user
++ readonly : readonly fields are not editable by user
++ disabled : disabled fields are neither editable nor posted to server
 + required : contains(true, false), defines field element is required or not respectively.
-+ noedit
-+ nodb
-+ multiple
-+ max
-+ min
-+ pattern
-+ size
++ noedit : for displaying fields whose data is not alterable by user
++ nodb : for displaying fields that are not posted to db
++ multiple : for selecting multiple options
++ max : specifies the maximum value allowed
++ min : specifies the minimum value allowed
++ step : specifies the legal number intervals
++ maxlength : the maximum number of characters allowed
++ minlength : the minimum number of characters required
++ pattern : specify a regular expression that the field value is checked against
++ size : specify the width of a field element, in characters
 + src : used by other field attributes like widget, source, module, etc
 + widget : loads widget into forms defined by src
 + source : loads a source file relative to APPROOT, or absolute path defined by src
@@ -101,11 +104,11 @@ Forms are JSON files controlled by Logiks Form Schema 1.0.
 + color : is input field of type color
 + suggest : allows a editable dropdown for suggested elements from the same column
 + date/datetime/month/year/time  : is input field of type date, datetime etc
-+ select/dropdown
-+ dataSelector 
-+ dataSelectorFromUniques 
-+ dataSelectorFromTable
-+ dataMethod 
++ select/dropdown : 
++ dataSelector : 
++ dataSelectorFromUniques : 
++ dataSelectorFromTable : 
++ dataMethod : 
 	+ name : Name of method/function to call
 	+ valuefield : value to pass to this method
 + radio/checkbox
