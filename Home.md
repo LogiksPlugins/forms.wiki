@@ -146,16 +146,16 @@ You can set $_SESSION['FORM_CONFIG'] to parameters array, which is then merged w
 		 "edit"=>[
 		            "hooks"=> [
     		                "presubmit"=> [
-                		    "modules"=>["bizrules","testing"]
+                		    "modules"=>["module1","module5"]
                 		],
                 		"postsubmit"=> [
-                		    "modules"=>["bizflow","bizlogger"]
+                		    "modules"=>["module2","module1"]
                 		]
     		             ]
 		        ],
 		        "hooks"=> [
-		         	"postsubmit"=> [
-            		    "modules"=>["bizflow","bizlogger","asdasd"]
-            		]
-		 ]
+		          "postsubmit"=> [
+            		       "modules"=>["module1","module3","module4"]
+            		   ]
+		         ]
 	];
