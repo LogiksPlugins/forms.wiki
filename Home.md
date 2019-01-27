@@ -138,3 +138,6 @@ Forms are JSON files controlled by Logiks Form Schema 1.0.
 
 ### Autocomplete Elements (if false)
 + autocomplete: false :: this stops the field to have autocomplete by html5
+
+### Global Configuration
+You can set $_SESSION['FORM_CONFIG'] to parameters array, which is then merged with the form configuration at run time. This allows you to insert dynamic variables into the forms.
