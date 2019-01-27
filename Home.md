@@ -142,20 +142,20 @@ Forms are JSON files controlled by Logiks Form Schema 1.0.
 ### Global Configuration
 You can set $_SESSION['FORM_CONFIG'] to parameters array, which is then merged with the form configuration at run time. This allows you to insert dynamic variables into the forms.
 
-   $_SESSION['FORM_CONFIG'] = [
-		 "edit"=>[
-		            "hooks"=> [
-    		                "presubmit"=> [
-                		    "modules"=>["module1","module5"]
-                		],
-                		"postsubmit"=> [
-                		    "modules"=>["module2","module1"]
-                		]
-    		             ]
-		        ],
-		        "hooks"=> [
-		          "postsubmit"=> [
-            		       "modules"=>["module1","module3","module4"]
-            		   ]
-		         ]
-	];
+    $_SESSION['FORM_CONFIG'] = [
+    		 "edit"=>[
+    		            "hooks"=> [
+        		                "presubmit"=> [
+                    		    "modules"=>["module1","module5"]
+                    		],
+                    		"postsubmit"=> [
+                    		    "modules"=>["module2","module1"]
+                    		]
+        		             ]
+    		        ],
+    		        "hooks"=> [
+    		          "postsubmit"=> [
+                		       "modules"=>["module1","module3","module4"]
+                		   ]
+    		         ]
+    	];
